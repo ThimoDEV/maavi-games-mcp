@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "nl.maavi/games",
+  "title": "Maavi Games",
+  "description": "Make branded prize wheels, scratch cards and memory games; publish them and read plays and leads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://maavi.nl/developers",
+  "repository": {
+    "url": "https://github.com/ThimoDEV/maavi-games-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://maavi.nl/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maavi.nl/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. \"Bearer mg_...\" with an API key from Account -> API keys in Maavi Games. Making drafts works without it; saving, publishing, results and ending a game need it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

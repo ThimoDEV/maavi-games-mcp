@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "maavi-games",
+  "version": "1.0.0",
+  "description": "Make branded prize wheels, scratch cards and memory games for trade-show booths, cafés and shops, publish them and read plays and leads.",
+  "author": {
+    "name": "Maavi",
+    "email": "contact@maavi.nl",
+    "url": "https://maavi.nl"
+  },
+  "homepage": "https://maavi.nl/developers",
+  "repository": "https://github.com/ThimoDEV/maavi-games-mcp",
+  "license": "MIT",
+  "keywords": [
+    "maavi",
+    "prize wheel",
+    "spin the wheel",
+    "scratch card",
+    "memory game",
+    "trade show",
+    "booth game",
+    "lead capture",
+    "giveaway",
+    "gamification"
+  ]
+}
